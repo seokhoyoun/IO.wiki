@@ -1,4 +1,5 @@
-'''
+```
+
 package io.silsub2;
 
 import java.io.*;
@@ -86,4 +87,5 @@ public class SungjukProcess {
 	}
 
 }
-'''
+
+```
